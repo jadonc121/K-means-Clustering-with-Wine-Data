@@ -1,4 +1,4 @@
-# K-Means Clustering on Wine Data
+# K-means Clustering with Wine Data
 
 _**Early project (2024).** I wrote this as one notebook before moving into industry, and I've kept it as-is to show my starting point. I now structure projects as modular, reusable Python code. See [my current project](https://github.com/jadonc121/causal-inference) for what that looks like._
 
